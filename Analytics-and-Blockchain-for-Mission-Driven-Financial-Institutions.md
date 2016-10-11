@@ -21,20 +21,20 @@ Discussion sessions will be built around scenarios and vignettes highlighting ke
 
 Scenarios under development include: 
 
-•	Crypto-Solar Security Hypothesis (DCI)
-•	Bond in Box Hypothesis (Tentative)
-•	Blockchain Border Bank Hypothesis (Human Dynamics/DCI)
-•	Self-Issued Blockchain Identity Hypothesis (Human Dynamics)
-•	Loan Origination & Servicing Hypothesis (Human Dynamics)
-•	Official Digital Public Registry Hypothesis (Tentative)
-•	The Credit-Collective (DCI/Human Dynamics)
+*	Crypto-Solar Security Hypothesis (DCI)
+*	Bond in Box Hypothesis (Tentative)
+*	Blockchain Border Bank Hypothesis (Human Dynamics/DCI)
+*	Self-Issued Blockchain Identity Hypothesis (Human Dynamics)
+*	The Credit-Collective (DCI/Human Dynamics)
+*	Loan Origination & Servicing Hypothesis (Human Dynamics)
+*	Official Digital Public Registry Hypothesis (Tentative)
 
 The discussion will explore implications of these emerging technologies for lending practices, operations and success measures in two primary mission-focused contexts: 
 
 1)	Economic development, anchored by the Inter-American Development Bank
 2)	Community-focused financial services, anchored by US based Credit Unions.  
 
-The final hour of discussion will focus on effective tools, best practices and example models for harnessing innovation to explore, test, adapt and adopt these emerging technologies. The formal sessions will conclude with wrap up remarks by Professor Pentland at 4:15pm. 
+A wrap up discussion will focus on effective tools, best practices and example models for harnessing innovation to explore, test, adapt and adopt these emerging technologies, concluding with remarks by Professor Pentland 
 
 # Dinner and Reception Invitation: 
 
