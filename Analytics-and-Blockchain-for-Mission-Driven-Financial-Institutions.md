@@ -11,9 +11,8 @@ Convened by Professor Alex "Sandy" Pentland at the MIT Media Lab, this event pro
 
 Our host, MIT Media Lab Professor Pentland will open the event by framing key issues, ideas and questions, followed by a handful of topic-centered sessions about MIT projects and innovations.
 
-## Simon Johnson
-
-The day features a special talk with MIT Sloan Professor Simon Johnson, who brings a uniquely valuable perspective on global development, innovation and entrepreneurship. 
+## Simon Johnson 
+(Tentative) The day features a special talk with MIT Sloan Professor Simon Johnson, who brings a uniquely valuable perspective on global development, innovation and entrepreneurship. 
 
 ## Round-Table Discussions:
 
