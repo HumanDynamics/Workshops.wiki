@@ -26,13 +26,10 @@ Scenarios under development include:
 *	Blockchain Border Bank Hypothesis (Human Dynamics/DCI)
 *	Self-Issued Blockchain Identity Hypothesis (Human Dynamics)
 *	The Credit-Collective (DCI/Human Dynamics)
-*	Loan Origination & Servicing Hypothesis (Human Dynamics)
+*	Automated Loan Fund Hypothesis (Human Dynamics)
 *	Official Digital Public Registry Hypothesis (Tentative)
 
-The discussion will explore implications of these emerging technologies for lending practices, operations and success measures in two primary mission-focused contexts: 
-
-1)	Economic development, anchored by the Inter-American Development Bank
-2)	Community-focused financial services, anchored by US based Credit Unions.  
+The discussion will explore implications of these emerging technologies for lending practices, operations and success measures in two primary mission-focused contexts of 1) Economic development, anchored by the Inter-American Development Bank, and 2) Community-focused financial services, anchored by US based Credit Unions.  
 
 A wrap up discussion will focus on effective tools, best practices and example models for harnessing innovation to explore, test, adapt and adopt these emerging technologies, concluding with remarks by Professor Pentland 
 
