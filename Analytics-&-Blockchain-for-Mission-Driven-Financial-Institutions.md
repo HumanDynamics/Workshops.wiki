@@ -1,8 +1,7 @@
+# Tentative Agenda
 **Roundtable Discussion at the MIT Media Lab**
 * October 18th, 2016 from 10:30am - 4:00pm
 * 20 Ames Street, Cambridge MA; E14-240
-
-### Tentative Agenda
 
 Convened by Professor Alex "Sandy" Pentland at the MIT Media Lab, this event provides an opportunity for a small group of invited stakeholders, innovators and thought leaders to explore the transformative potential of analytics and blockchains for mission-driven financial institutions. 
 
