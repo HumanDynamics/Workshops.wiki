@@ -3,7 +3,7 @@
 * October 18th, 2016 from 10:30am - 4:00pm
 * 20 Ames Street, Cambridge MA; E14-240
 
-Convened by Professor Alex "Sandy" Pentland at the MIT Media Lab, this event provides an opportunity for a small group of invited stakeholders, innovators and thought leaders to explore the transformative potential of analytics and blockchains for mission-driven financial institutions. 
+Convened by Professor Alex "Sandy" Pentland at the MIT Media Lab, this event provides an opportunity for a small group of invited stakeholders, innovators and thought leaders to explore the transformative potential of analytics and blockchains for community-driven financial institutions. 
 
 ## Sandy Pentland
 
@@ -26,7 +26,7 @@ Scenarios under development include:
 *	Automated Loan Fund Hypothesis (Human Dynamics)
 *	Official Digital Public Registry Hypothesis (Tentative)
 
-The discussion will explore implications of these emerging technologies for lending practices, operations and success measures in two primary mission-focused contexts of 1) Economic development, anchored by the Inter-American Development Bank, and 2) Community-focused financial services, anchored by US based Credit Unions.  
+The discussion will explore implications of these emerging technologies for lending practices, operations and success measures in two primary contexts of 1) Economic development, anchored by the Inter-American Development Bank, and 2) Community-focused financial services, anchored by US based Credit Unions.  
 
 A wrap up discussion will focus on effective tools, best practices and example models for harnessing innovation to explore, test, adapt and adopt these emerging technologies, concluding with remarks by Professor Pentland 
 
