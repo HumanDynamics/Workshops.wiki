@@ -1,7 +1,7 @@
 # Roundtable Discussion at the MIT Media Lab
 * **Analytics & Blockchain for Community Focused Financial Institutions**  
 * October 18th, 2016 from 10:30am - 4:00pm
-* 20 Ames Street, Cambridge MA; E14-240
+* Room E14-240; 20 Ames Street, Cambridge MA
 
 Hosted by Professor Alex "Sandy" Pentland at the MIT Media Lab, this event provides an opportunity for a small group of invited stakeholders, innovators and thought leaders to explore the transformative potential of analytics and blockchains for community-driven financial institutions. 
 
