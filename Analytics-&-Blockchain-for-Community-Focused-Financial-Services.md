@@ -19,27 +19,29 @@ Discussion sessions will be built around scenarios and vignettes highlighting ke
 Scenarios under development include: 
 
 *	Crypto-Solar Security Hypothesis (DCI)
-*	Blockchain Border Bank/Automated Loan Fund (Human Dynamics/DCI)
+*	Blockchain Border Bank/Automated Loan Fund (Dominican Republic) (Human Dynamics/DCI)
+*       Blockchain Warehouse Receipts (Mexico) (DCI)
 *	Self-Issued Blockchain Identity Hypothesis (Human Dynamics)
-*	The Credit-Collective (DCI/Human Dynamics)
-*	Official Digital Public Registry Hypothesis (Tentative)
+*	Credit-Collective (Kenya?)(Dominican Republic?) (DCI/Human Dynamics)
 
-The discussion will explore implications of these emerging technologies for lending practices, operations and success measures in two primary contexts of 1) Economic development, anchored by the Inter-American Development Bank, and 2) Community-focused financial services, anchored by US based Credit Unions.  
+The discussion will explore implications of these emerging technologies for lending practices, operations and success measures in two primary contexts:
+* Economic development, anchored by the Inter-American Development Bank, and
+* Community-focused financial services, anchored by US based Credit Unions.  
+
+Based on discussions, the group will have opportunities to go deeper into topics and projects of interest in breakout groups.  
 
 A wrap up discussion will focus on effective tools, best practices and example models for harnessing innovation to explore, test, adapt and adopt these emerging technologies, concluding with remarks by Professor Pentland 
 
 ## Tentative Agenda
 
-### 10:30
-* Welcomes and Overview
+### 10:30: Welcomes and Overview
 
-### 10:45
+### 10:45: Lightning Talks 
 
-* Lightning Talks on Scenarios & Projects
-* Topic-Centered Facilitated Discussions
+This session features a handful of lightning talks led presented by MIT researchers about key topics and projects to catalyze discussion and the flow of ideas.  Each lightning talk will be followed by a short period for discussion.  The ideas and questions surfaced during this session will form a basis for attendees to form smaller breakout groups after lunch. 
 
-### 12:30
-* Lunch 
+### 12:30 Lunch 
+
 * Optional Media Lab Tour
 
 ### 1:30
