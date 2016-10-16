@@ -9,7 +9,7 @@ Hosted by Professor Alex "Sandy" Pentland at the MIT Media Lab, this event provi
 
 ## 10:30 Welcomes and Overview
 
-Our host, MIT Media Lab Professor Pentland will open the event by framing key issues, ideas and questions, followed by a handful of topic-centered sessions about MIT projects and innovations.  We hope for at least some portion of the day MIT Sloan Professor Simon Johnson will be able to join us, bringing a uniquely valuable perspective on global development, innovation and entrepreneurship. 
+Our host, MIT Media Lab Professor Pentland will open the event by framing key issues, ideas and questions, followed by a handful of topic-centered sessions about MIT projects and innovations.  Tentatively, MIT Sloan Professor Simon Johnson may also be able to join us for some portion of the day, bringing a uniquely valuable perspective on global development, innovation and entrepreneurship. 
 
 
 ## 10:45 Lightning Talks and Roundtable Discussions
