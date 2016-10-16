@@ -15,6 +15,6 @@ Placeholders:
 # Trust Networks:
 
 * http://openpds.media.mit.edu/documents/System_Rules.pdf and 
-* http://openpds.media.mit.edu/documents/Participation_Agreement.pdf
+* http://openpds.media.mit.edu/documents/Participation_Agreement.pdf and http://openpds.media.mit.edu/documents/Participation_Agreement.pdf
 * Example: http://idfederation.org and http://idfederation.org/wp-content/uploads/2014/05/Final-Trust-Framework-20140429-web.pdf
 
