@@ -5,35 +5,36 @@
 
 Hosted by Professor Alex "Sandy" Pentland at the MIT Media Lab, this event provides an opportunity for a small group of invited stakeholders, innovators and thought leaders to explore the transformative potential of analytics and blockchains for community-driven financial institutions. 
 
-Our host, MIT Media Lab Professor Pentland will open the event by framing key issues, ideas and questions, followed by a handful of topic-centered sessions about MIT projects and innovations.  We hope for at least some portion of the day MIT Sloan Professor Simon Johnson will be able to join us, bringing a uniquely valuable perspective on global development, innovation and entrepreneurship. 
 
 ## Round-Table Discussions:
+
+# Tentative Agenda
+
+## 10:30 Welcomes and Overview
+
+Our host, MIT Media Lab Professor Pentland will open the event by framing key issues, ideas and questions, followed by a handful of topic-centered sessions about MIT projects and innovations.  We hope for at least some portion of the day MIT Sloan Professor Simon Johnson will be able to join us, bringing a uniquely valuable perspective on global development, innovation and entrepreneurship. 
+
+
+## 10:45 Lightning Talks and Roundtable Discussions
 
 Lightning talks will explore innovative capabilities of analytics and blockchain technologies for economic development and community-focused financial services, highlighting opportunities in the context of lending processes, operations and success measures. The talks will serve as "Firestarters" to catalyze discussion of key topics, questions and ideas.  
 
 Scenarios under development include: 
 
 *	Crypto-Solar Security Hypothesis (DCI)
-*	Blockchain Border Bank/Automated Loan Fund (Dominican Republic) (Human Dynamics/DCI)
-*       Blockchain Warehouse Receipts (Mexico) (DCI)
+*	Automated Loan Funds and Blockchain Border Bank (Human Dynamics/DCI)
+*       Blockchain Warehouse Receipts (DCI)
 *	Self-Issued Blockchain Identity Hypothesis (Human Dynamics)
-*	Credit-Collective (Kenya?)(Dominican Republic?) (DCI/Human Dynamics)
+*	Credit-Collective (DCI/Human Dynamics)
 
-A wrap up discussion will focus on effective tools, best practices and example models for harnessing innovation to explore, test, adapt and adopt these emerging technologies, concluding with remarks by Professor Pentland 
+The ideas and questions surfaced during this session will form a basis for attendees to form smaller breakout groups after lunch. 
 
-# Tentative Agenda
+## 12:30 Lunch
 
-## 10:30 Welcomes and Overview
+* During lunch, attendees will have opportunity to informally discuss and consider which key topics, questions and ideas to discuss more deeply in smaller group breakout sessions
+* A short Media Lab Tour is available for attendees at some point during lunch
 
-## 10:45 Lightning Talks 
-
-This session features a handful of lightning talks led presented by MIT researchers about key topics and projects to catalyze discussion and the flow of ideas.  Each lightning talk will be followed by a short period for discussion.  The ideas and questions surfaced during this session will form a basis for attendees to form smaller breakout groups after lunch. 
-
-## 12:30 Lunch 
-
-* Optional Media Lab Tour
-
-## 1:30  Breakout Discussions
+## 1:30 Breakout Discussions 
 
 * Smaller Group Discussions
 * 2:30 Report Backs
@@ -47,7 +48,7 @@ This session features a handful of lightning talks led presented by MIT research
 
 ## 3:45 Wrap Up
 
-* Wrap Up and Next Steps
+A wrap up discussion will focus on effective tools, best practices and example models for harnessing innovation to explore, test, adapt and adopt these emerging technologies, concluding with remarks by Professor Pentland 
 
 # Optional Dinner and Reception
 
