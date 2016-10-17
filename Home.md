@@ -57,3 +57,4 @@ Attendees are invited to continue the conversations that evening at an optional 
 <img width="654" alt="screen shot 2016-10-17 at 3 07 39 pm" src="https://cloud.githubusercontent.com/assets/2357755/19451588/cc34d3ec-947b-11e6-8f48-607054ab7dac.png">
 <img width="1182" alt="screen shot 2016-10-17 at 3 10 39 pm" src="https://cloud.githubusercontent.com/assets/2357755/19451676/e7eb9350-947b-11e6-9b95-9ef76a34e48f.png">
 
+<img width="1240" alt="screen shot 2016-10-17 at 3 11 51 pm" src="https://cloud.githubusercontent.com/assets/2357755/19451769/142d0b06-947c-11e6-9846-c15114363364.png">
