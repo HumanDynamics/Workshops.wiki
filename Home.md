@@ -18,11 +18,10 @@ Lightning talks will explore innovative capabilities of analytics and blockchain
 
 Scenarios under development include: 
 
-*	Crypto-Solar Security Hypothesis (DCI)
 *	Automated Loan Funds and Blockchain Border Bank (Human Dynamics/DCI)
-*       Blockchain Warehouse Receipts (DCI)
 *	Self-Issued Blockchain Identity Hypothesis (Human Dynamics)
 *	Credit-Collective (DCI/Human Dynamics)
+*	Crypto-Solar Security Hypothesis (DCI)
 
 The ideas and questions surfaced during this session will form a basis for attendees to form smaller breakout groups after lunch. 
 
