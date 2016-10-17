@@ -54,7 +54,6 @@ Attendees are invited to continue the conversations that evening at an optional 
 
 **This MIT Media Lab event is a collaboration of the [Human Dynamics Lab](http://hd.media.mit.edu) and the [Digital Currency Initiative](http://dci.mit.edu).**
 
-<img width="1024" alt="screen shot 2016-10-17 at 3 08 58 pm" src="https://cloud.githubusercontent.com/assets/2357755/19451565/b5e64bf2-947b-11e6-99b5-f9a2a06332b0.png">
-
+<img width="654" alt="screen shot 2016-10-17 at 3 07 39 pm" src="https://cloud.githubusercontent.com/assets/2357755/19451588/cc34d3ec-947b-11e6-8f48-607054ab7dac.png">
 <img width="575" alt="screen shot 2016-10-17 at 3 04 02 pm" src="https://cloud.githubusercontent.com/assets/2357755/19451384/0fa879ae-947b-11e6-9e51-5d7cff5b538e.png">
 
