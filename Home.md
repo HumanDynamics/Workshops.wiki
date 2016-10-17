@@ -50,3 +50,5 @@ A wrap up discussion will focus on effective tools, best practices and example m
 # Optional Dinner and Reception
 
 Attendees are invited to continue the conversations that evening at an optional social dinner at a local venue, to be decided and announced at the close of the day. Immediately following the event (4:30-5:30), attendees are invited to an optional reception at the Cambridge Innovation Center for demonstrations of relevant blockchain and analytics technologies and networking with "civic hackers" who volunteer with organizations like yours to rapidly develop projects with open source and open standards on GitHub.
+
+**This event is the result of MIT Media Lab collaboration by the Lab Human Dynamics Lab and the Digital Currency Initiative.**
