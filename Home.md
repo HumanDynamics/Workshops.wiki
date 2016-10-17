@@ -3,7 +3,7 @@
 * October 18th, 2016 from 10:30am - 4:00pm
 * Room E14-240; 20 Ames Street, Cambridge MA
 
-Hosted by Professor Alex "Sandy" Pentland at the MIT Media Lab, this event provides an opportunity for a small group of invited stakeholders, innovators and thought leaders to explore the transformative potential of analytics and blockchains for community-driven financial institutions. 
+Co-Hosted by Professor Alex "Sandy" Pentland and the Digital Currency Initiative at the MIT Media Lab, this event provides an opportunity for a small group of invited stakeholders, innovators and thought leaders to explore the transformative potential of analytics and blockchains for community-driven financial institutions. 
 
 # Tentative Agenda
 
