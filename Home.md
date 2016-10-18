@@ -1,5 +1,6 @@
 # Roundtable Discussion at the MIT Media Lab
 * **Analytics & Blockchain for Community Focused Financial Institutions**  
+
 * October 18th, 2016 from 10:30am - 4:00pm
 * Room E14-240; 20 Ames Street, Cambridge MA
 
@@ -51,3 +52,6 @@ A wrap up discussion will focus on effective tools, best practices and example m
 Attendees are invited to continue the conversations that evening at an optional social dinner at a local venue, to be decided and announced at the close of the day. Immediately following the event (4:30-5:30), attendees are invited to an optional reception at the Cambridge Innovation Center for demonstrations of relevant blockchain and analytics technologies and networking with "civic hackers" who volunteer with organizations like yours to rapidly develop projects with open source and open standards on GitHub.
 
  *  *  *  *  * 
+
+<img width="435" alt="screen shot 2016-10-18 at 2 23 36 am" src="https://cloud.githubusercontent.com/assets/2357755/19466620/39e77c74-94da-11e6-9ebd-7c66e5363d5a.png">
+
