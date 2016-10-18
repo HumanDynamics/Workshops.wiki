@@ -47,7 +47,7 @@ The ideas and questions surfaced during this session will provide a basis for at
 
 After the second breakout, the whole group gathers to review and synthesize the main ideas of the day, highlighting options and unique opportunities for financial institutions with social missions to harness emerging technology for the common good.  Professor Sandy Pentland will make closing remarks to wrap up roundtable discussions for the day.
 
-## 4:00 Roundtable Discussion Close
+## 4:00 Roundtable Discussions Close
 
 # Optional Evening Activities
 
