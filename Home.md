@@ -3,7 +3,7 @@
 
 **Analytics & Blockchain for Community Focused Financial Institutions**    
 October 18th, 2016 from 10:30am - 4:00pm    
-Room E14-240; 20 Ames Street, Cambridge MA      
+75 Amherst Street, Room E14-240; Cambridge MA      
 
 Co-Hosted by the [MIT Digital Currency Initiative](http://dci.mit.edu) and [MIT Human Dynamics Lab](http://hd.media.mit.edu), this event provides an opportunity for a small group of invited stakeholders, innovators and thought leaders to explore the transformative potential of data, analytics and blockchains for financial institutions with social missions. Facilitated and organized by Chelsea Barabas of the DCI and Dazza Greenwood of Human Dynamics, the day is designed to foster participatory learning and creative idea flow with the aim of identifying options and opportunities for innovative action.
 
