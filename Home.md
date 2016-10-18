@@ -11,7 +11,7 @@ Co-Hosted by Professor Alex "Sandy" Pentland and the Digital Currency Initiative
 
 ## 10:30 Welcomes and Overview
 
-Our host, MIT Media Lab Professor Pentland will open the event by framing key issues, ideas and questions, followed by a handful of topic-centered sessions about MIT projects and innovations.  Tentatively, MIT Sloan Professor Simon Johnson may also be able to join us for some portion of the day, bringing a uniquely valuable perspective on global development, innovation and entrepreneurship. 
+Our convenor, MIT Media Lab Professor Pentland will open the event by framing key issues, ideas and questions, followed by a handful of topic-centered sessions about MIT projects and innovations.  Tentatively, MIT Sloan Professor Simon Johnson may also be able to join us for some portion of the day, bringing a uniquely valuable perspective on global development, innovation and entrepreneurship. 
 
 
 ## 10:45 Lightning Talks and Roundtable Discussions
