@@ -1,16 +1,12 @@
-## Analytics & Blockchain for Community Focused Financial Institutions
 ## Roundtable Discussion at the MIT Media Lab**
- 
-**A collaborative event of the
-[Human Dynamics Lab](http://hd.media.mit.edu) and the [Digital Currency Initiative](http://dci.mit.edu).**
+ ### Analytics & Blockchain for Community Focused Financial Institutions
 <img width="435" alt="screen shot 2016-10-18 at 2 23 36 am" src="https://cloud.githubusercontent.com/assets/2357755/19466620/39e77c74-94da-11e6-9ebd-7c66e5363d5a.png">
 * October 18th, 2016 from 10:30am - 4:00pm
 * Room E14-240; 20 Ames Street, Cambridge MA
 
-Co-Hosted by the Digital Currency Initiative (DCI) and MIT Human Dynamics Lab, this event provides an opportunity for a small group of invited stakeholders, innovators and thought leaders to explore the transformative potential of data, analytics and blockchains for financial institutions with social missions. Organized and facilitated by Chelsea Barabas of the DCI and Dazza Greenwood of Human Dynamics, the day is designed to foster participatory learning and creative idea flow with the aim of identifying options and opportunities for innovative action.
+Co-Hosted by the Digital Currency Initiative (DCI) and MIT Human Dynamics Lab, this event provides an opportunity for a small group of invited stakeholders, innovators and thought leaders to explore the transformative potential of data, analytics and blockchains for financial institutions with social missions. Facilitated and organized by Chelsea Barabas of the DCI and Dazza Greenwood of Human Dynamics, the day is designed to foster participatory learning and creative idea flow with the aim of identifying options and opportunities for innovative action.
 
 # Tentative Agenda
-
 
 ## 10:30 Roundtable Discussions Open
 
@@ -62,5 +58,6 @@ After the second breakout, the whole group gathers to review and synthesize the 
 
  *  *  *  *  * 
 
-<img width="435" alt="screen shot 2016-10-18 at 2 23 36 am" src="https://cloud.githubusercontent.com/assets/2357755/19466620/39e77c74-94da-11e6-9ebd-7c66e5363d5a.png">
+**A collaborative event of the
+[Human Dynamics Lab](http://hd.media.mit.edu) and the [Digital Currency Initiative](http://dci.mit.edu).**
 
