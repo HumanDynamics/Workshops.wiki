@@ -20,17 +20,17 @@ Lightning talks will explore innovative capabilities of analytics and blockchain
 
 Scenarios under development include: 
 
-*	Automated Loan Funds and Blockchain Border Bank (Human Dynamics/DCI)
-*	Self-Issued Blockchain Identity Hypothesis (Human Dynamics)
-*	Credit-Collective (DCI/Human Dynamics)
-*	Crypto-Solar Security Hypothesis (DCI)
+* Self-Issued Blockchain Identity Infrastructure (Human Dynamics)
+* Automated Loan Funds and Blockchain Border Bank (Human Dynamics/DCI)
+* Credit-Collective (DCI/Human Dynamics)
+* Crypto-Solar Security Hypothesis (DCI)
 
-The ideas and questions surfaced during this session will form a basis for attendees to form smaller breakout groups after lunch. 
+The ideas and questions surfaced during this session will provide a basis for attendees to form smaller breakout groups after lunch. 
 
 ## 12:30 Lunch
 
 * During lunch, attendees will have opportunity to informally discuss and consider which key topics, questions and ideas to discuss more deeply in smaller group breakout sessions
-* A short Media Lab Tour is available for attendees at some point during lunch
+* A short Media Lab tour can be arranged for interested attendees 
 
 ## 1:30 Breakout Discussions 
 
