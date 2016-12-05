@@ -2,9 +2,9 @@
 
 **Below is a running content collection of possible inputs to the upcoming January IAP Legal Analytics Workshop**
 
-## Innovative classifications by areas of law practice by BLUE J Legal:
+## Simulating Court Judgments in New Situations
 
-According to the [BLUE J site](http://www.bluejlegal.com/blue-j): 
+An innovative set of situational classifications by areas of legal practice using AI and extensive ML expert training .  According to the [BLUE J site](http://www.bluejlegal.com/blue-j): 
 
 > "Blue J allows you to simulate the judgment of a court in a new situation. Using advances in artificial intelligence and extensive training by computer scientists and law professors from the University of Toronto, Blue J helps you to navigate uncertainty when there are competing reasonable arguments. 
  
