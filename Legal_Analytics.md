@@ -4,7 +4,7 @@
 
 ## Innovative classifications by areas of law practice by BLUE J Legal:
 
-According to the BLUE J site: 
+According to the [BLUE J site](http://www.bluejlegal.com/blue-j): 
 
 > "Blue J allows you to simulate the judgment of a court in a new situation. Using advances in artificial intelligence and extensive training by computer scientists and law professors from the University of Toronto, Blue J helps you to navigate uncertainty when there are competing reasonable arguments. 
  
