@@ -80,7 +80,7 @@ How to approach this exercise:
 
 * Show How a Party Can Use the Same Private Key to Digitally Sign a Legal Contract and Smart Contract Pertaining to the Same Transaction
 
-### 2. Assume Public Key Cryptography IS NOT Used to Digitally Sign a Legal Contracts:**
+### 2. Assume Public Key Cryptography IS NOT Used to Digitally Sign a Legal Contract
 
 * Show How to Link Parties, Provisions and Processes of a Legal Contract and Smart Contract Pertaining to the Same Transaction
 
