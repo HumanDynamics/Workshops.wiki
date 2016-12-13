@@ -62,7 +62,7 @@ Spotlights: UETA/ESIGN Electronic Agents and Automated Transactions
 
 ## A. Flash Design Team Projects: Quick Sketch Diagram and/or Rapid Prototype Demo 
 
-## CHALLENGE: LINK SMART CONTRACT AND LEGAL CONTRACT PERTAINING TO THE SAME TRANSACTION
+### CHALLENGE: LINK SMART CONTRACT AND LEGAL CONTRACT PERTAINING TO THE SAME TRANSACTION
 
 How to approach this exercise: 
 * [Note: A brief information pack and project template will be provided to assist teams with quick generation and submission of diagram or demo projects]
@@ -81,7 +81,7 @@ How to approach this exercise:
 
 ## B. Scenario-Based Team Projects: Role-Play and/or Write Transcript for a Simple Mock Trial 
 
-## CHALLENGE: ESTABLISH OR PREVENT ADMISSIBILITY OF SMART CONTRACT INTO EVIDENCE
+### CHALLENGE: ESTABLISH OR PREVENT ADMISSIBILITY OF SMART CONTRACT INTO EVIDENCE
 
 * How to approach this exercise: 
 * [Note: A brief information pack and project template will be provided with a generic transcript and standard documentary evidence in plain text format to assist teams with rapid development and delivery of the project]
