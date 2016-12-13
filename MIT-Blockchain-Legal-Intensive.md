@@ -1,8 +1,10 @@
 This outline of the 2017 MIT/IAP Blockchain Legal Intensive course content is a work in progress.
 
-# I. Defining and Working With Blockchain Systems
+# I. Legal Intensive Lectures 
 
-## A. Introductory Lectures
+## A. Defining and Distinguishing Business, Legal and Technology Dimensions of Blockchain Systems
+
+**Topics Covered:**
 
 1. Overview of Blockchains, Distributed Ledgers and Smart Contracts As "Technology Systems"
 2. Business/Financial and Legal/Regulatory Dimensions of Technology Systems
@@ -10,11 +12,62 @@ This outline of the 2017 MIT/IAP Blockchain Legal Intensive course content is a 
 4. Using the Technology Systems to Better Address Common Legal Issues
 5. Potential of this Technology to Transform Law and Legal Practice
 
-## B. Hands-On, Project Based Experiential Learning: 
+## B. Understanding Legal and Regulatory Dimensions of Blockchain Systems
 
-### 1. Flash Design Team Projects: Quick Sketch Diagram and/or Rapid Prototype Demo 
+### 1: Property and Ownership
 
-CHALLENGE: LINK SMART CONTRACT AND LEGAL CONTRACT PERTAINING TO THE SAME TRANSACTION
+Spotlights: Title, Rights and Exchange of Intangible Digital Assets 
+
+**Digital Property Legal Topics Covered: **
+
+* Nature and Definition of Property; 
+* The Bundle of Rights Knows as Property Ownership 
+* The Laws of Lost Property
+* Establishing Ownership Rights to Types of Property With No Title
+* Theft, Damage, Conversion and Other Violations of Property Rights
+* World Economic Forum Approaches to Personal Data as a New Asset Class
+* Identification and Tracking of Dynamically Evolving Analytics and Big Data
+* Tax, SEC Disclosure and Litigation Approaches to Digital Asset Valuation
+
+
+### 2: Enforceable Contracts: 
+
+**General Contract Law Topics Covered:**
+
+Spotlight: Contract Formation, Management, Amendment and Termination
+
+* Nature and Definition of Contracts
+* Distinguishing Contracts from Other Agreements and Promises
+* Context-Based Contract Rules: Employment, EULA, Loan, Insurance, etc
+* Power of Enforceability: Legal Liability, Resource and Remedies
+* Limits of Enforceability: Cost, Risk, Value and Efficient Breach
+
+**Electronic Contract Law Topics Covered:**
+
+Spotlights: UETA/ESIGN Electronic Agents and Automated Transactions
+
+* Common Law (ie: judicial holdings) and Standard Law (ie: Uniform, Model and Restatements of Law) Definitions and Rules of Electronic Contracts
+* The Nature and Definition of Manual, Electronic and Digital Signatures, Assent, Authorizations and Consent
+* Contract Formation by Electronic Agents Conducting Automated Transactions
+* Exemplary Electronic Contract Practices in Commerce, Apps, Payments and Government 
+* Astonishing Speed of Light Automated Contract Practices in High Frequency Trading
+
+**Enforceable Contracts and Blockchain Topics Covered:**
+
+* Linking the parties and property rights in legal contracts and transactions conducted on a blockchain
+* Linking the parties, provisions and processes of legal contracts and smart contracts pertaining to the same transaction(s)
+* Identifying the existence and potential impact of contractual terms associated with blockchain software and online services, including wallets, nodes, explorers, exchanges and integrations with off-chain systems.
+* Basic mapping between the business, legal and technology dimension of the same parties, roles, relationships, actions, interactions and transactions for a set of common blockchain case scenarios and fact patterns.
+
+### 3: Blockchain CLE Open Workbook of Reusable Samples, Standard Clauses and Common Terms
+
+* **Pending support and interest, this module may be available for inclusion in the January 2017 Blockchain Legal Intensive**
+
+# II. Hands-On, Project Based Experiential Learning: 
+
+## A. Flash Design Team Projects: Quick Sketch Diagram and/or Rapid Prototype Demo 
+
+### CHALLENGE: LINK SMART CONTRACT AND LEGAL CONTRACT PERTAINING TO THE SAME TRANSACTION
 
 How to approach this exercise: 
 * [Note: A brief information pack and project template will be provided to assist teams with quick generation and submission of diagram or demo projects]
@@ -29,9 +82,9 @@ How to approach this exercise:
 * Show How to Link Parties, Provisions and Processes of a Legal Contract and Smart Contract Pertaining to the Same Transaction
 
 
-### 2. Scenario-Based Team Projects: Role-Play and/or Write Transcript for a Simple Mock Trial 
+## B. Scenario-Based Team Projects: Role-Play and/or Write Transcript for a Simple Mock Trial 
 
-**CHALLENGE: ESTABLISH OR PREVENT ADMISSIBILITY OF SMART CONTRACT INTO EVIDENCE**
+### CHALLENGE: ESTABLISH OR PREVENT ADMISSIBILITY OF SMART CONTRACT INTO EVIDENCE
 
 
 * How to approach this exercise: 
@@ -47,45 +100,7 @@ How to approach this exercise:
 * With a written script or by demonstration, show the testimony and/or objections necessary to prevent a smart contract from being entered into evidence.
 
 
-
-# II. Understanding Legal and Regulatory Dimensions of Blockchain Systems
-
-## A. Legal Intensive Lectures 
-
-### 1: Property Ownership: 
-Spotlights: Title, Rights and Exchange of Intangible Digital Assets 
-
-Digital Property Legal Topics Covered: 
-* Nature and Definition of Property; 
-* The Bundle of Rights Knows as Property Ownership 
-* The Laws of Lost Property
-* Establishing Ownership Rights to Types of Property With No Title
-* Theft, Damage, Conversion and Other Violations of Property Rights
-* World Economic Forum Approaches to Personal Data as a New Asset Class
-* Identification and Tracking of Dynamically Evolving Analytics and Big Data
-* Tax, SEC Disclosure and Litigation Approaches to Digital Asset Valuation
-
-
-### 2: Enforceable Contracts: 
-Spotlights: UETA/ESIGN Electronic Agents and Automated Transactions
-
-General Contract Law Topics Covered:
-* Nature and Definition of Contracts
-* Distinguishing Contracts from Other Agreements and Promises
-* Context-Based Contract Rules: Employment, EULA, Loan, Insurance, etc
-* Power of Encorceability: Legal Liability, Resource and Remedies
-* Limits of Enforceability: Cost, Risk, Value and Efficient Breach
-
-Electronic Contract Law Topics Covered:
-* Common Law of Electronic Contracts (esp. key judicial holdings)
-* Standard Law of Electronic Contracts (esp. Uniform, Model and Restatement Law)
-* Contract Formation by Electronic Agents Conducting Automated Transactions
-* Electronic Contract Practices in Commerce, Payments and Government (esp. supply chains)
-* Speed of Light Automated Contract Practices in High Frequency Trading
-
-### 3: Blockchain CLE Open Workbook of Reusable Samples, Standard Clauses and Common Terms
-
-* **Pending support and interest, this module may be available for inclusion in the January 2017 Blockchain Legal Intensive**
+# II. 
 
 
 ## B. Hands-On, Project Based Experiential Learning: 
