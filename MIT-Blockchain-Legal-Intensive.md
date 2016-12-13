@@ -28,7 +28,7 @@ Spotlights: Property Title, Ownership Rights and Value Exchange
 * Tax, SEC Disclosure and Litigation Approaches to Digital Asset Valuation
 
 
-### C. Legal Contracts and Blockchain Systems: 
+## C. Legal Contracts and Blockchain Systems: 
 
 **General Contract Law Topics Covered:**
 
