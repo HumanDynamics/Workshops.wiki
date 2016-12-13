@@ -6,13 +6,13 @@ This outline of the 2017 MIT/IAP Blockchain Legal Intensive course content is a 
 
 **Topics Covered:**
 
-1. Overview of Blockchains, Distributed Ledgers and Smart Contracts As "Technology Systems"
-2. Business/Financial and Legal/Regulatory Dimensions of Technology Systems
-3. Survey of Legal Issues Arising Out of Technology Systems
-4. Using the Technology Systems to Better Address Common Legal Issues
-5. Potential of this Technology to Transform Law and Legal Practice
+1. Technology Overview of Blockchains, Distributed Ledgers and Smart Contracts Systems (hereafter "Blockchain Technology Systems")
+2. Business/Financial and Legal/Regulatory Dimensions of Blockchain Technology Systems
+3. Survey of Legal Issues Arising Out of Blockchain Technology Systems
+4. Using Blockchain Technology Systems to Better Address Common Legal Issues
+5. Potential of Blockchain Technology Systems to Transform Law and Legal Practice
 
-## B. Understanding Legal and Regulatory Dimensions of Blockchain Systems
+## B. Understanding Legal and Regulatory Dimensions of Blockchain Technology Systems
 
 ### 1: Property and Ownership
 
@@ -63,11 +63,12 @@ Spotlights: UETA/ESIGN Electronic Agents and Automated Transactions
 
 * **Pending support and interest, this module may be available for inclusion in the January 2017 Blockchain Legal Intensive**
 
+
 # II. Hands-On, Project Based Experiential Learning: 
 
 ## A. Flash Design Team Projects: Quick Sketch Diagram and/or Rapid Prototype Demo 
 
-### CHALLENGE: LINK SMART CONTRACT AND LEGAL CONTRACT PERTAINING TO THE SAME TRANSACTION
+## CHALLENGE: LINK SMART CONTRACT AND LEGAL CONTRACT PERTAINING TO THE SAME TRANSACTION
 
 How to approach this exercise: 
 * [Note: A brief information pack and project template will be provided to assist teams with quick generation and submission of diagram or demo projects]
@@ -75,17 +76,18 @@ How to approach this exercise:
 * For Technology Aspects of Your Solution, Please Include the Names and Links to Each Specific Tool or Solution You Would Use to Solve the Challenge (eg: the Apps/Products/Services/Libraries/Algorithms/Standards/Etc).  Highlight Each Aspect of Your Solution that Pertains to Business and/or Legal Dimensions of the Transaction. 
 
 
-**a) Assume Public Key Cryptography IS Used to Digitally Sign a Legal Contract:**
+### 1. Assuming Public Key Cryptography IS Used to Digitally Sign a Legal Contract:
+
 * Show How a Party Can Use the Same Private Key to Digitally Sign a Legal Contract and Smart Contract Pertaining to the Same Transaction
 
-**b) Assume Public Key Cryptography IS NOT Used to Digitally Sign a Legal Contracts:**
+### 2. Assume Public Key Cryptography IS NOT Used to Digitally Sign a Legal Contracts:**
+
 * Show How to Link Parties, Provisions and Processes of a Legal Contract and Smart Contract Pertaining to the Same Transaction
 
 
 ## B. Scenario-Based Team Projects: Role-Play and/or Write Transcript for a Simple Mock Trial 
 
-### CHALLENGE: ESTABLISH OR PREVENT ADMISSIBILITY OF SMART CONTRACT INTO EVIDENCE
-
+## CHALLENGE: ESTABLISH OR PREVENT ADMISSIBILITY OF SMART CONTRACT INTO EVIDENCE
 
 * How to approach this exercise: 
 * [Note: A brief information pack and project template will be provided with a generic transcript and standard documentary evidence in plain text format to assist teams with rapid development and delivery of the project]
@@ -93,15 +95,28 @@ How to approach this exercise:
 * Make sure all content is assigned to a Roles and at minimum to use the Roles for "Litigator", "Business Records Witness" and "Technology Expert Witness"
 
 
-**a) Prove the Evidentiary Admissibility of a Smart Contract**
+### 1. Prove the Evidentiary Admissibility of a Smart Contract**
+
 * With a written script or by demonstration, show the testimony necessary to lay the foundation necessary for a smart contract to be into evidence as proof of facts
 
-**b) Prevent Evidentiary Admissibility of a Smart Contract into Evidence**
+### 2. Prevent Evidentiary Admissibility of a Smart Contract into Evidence**
+
 * With a written script or by demonstration, show the testimony and/or objections necessary to prevent a smart contract from being entered into evidence.
 
 
-# II. 
+# III. Other Lectures Topics and Activities Currently Under Development
 
+## A. Legal Intensive Lecture Topics With Special Blockchain Focus
+
+Development of the following lecture topics are in progress but not currently planned for delivery in the month of January.
+
+1. Legal Identity: Spotlight on Legitimate Continuous Source, Autonomy and Consent of Identity
+2. Legal Notices: Spotlight on Providing and Receiving Valid, Verifiable & Binding Notice
+3: Regulated Records: Spotlight on Create/Modify, Secure/Access, Copy/Share & Store/Delete Laws
+4: Legal Entities: Spotlight on Entity Lifecycle of For-Profit/Non-Profit & Public/Quasi-Public
+5. Financial Regulation: Spotlight on Fiduciary Identity and Certification Services
+6. Elections Law: Spotlight on Protections and Safeguards for Secret Ballot Requirements
+7. Private Multilaterals: Spotlight on Supply Chain, Payment System & Identity Federation Rules
 
 ## B. Hands-On, Project Based Experiential Learning: 
 
@@ -113,24 +128,9 @@ The following individual or team-based projects and activities are in progress a
 4. Applying Blockchain for People to Safely Request/Receive Their Own Personal Data
 5. Applying Blockchain for Warehouse Receipts and Transferable Records
 
+## C. Group Discussion Topics on Potential of Blockchain to Resolve Legal Conundrums 
 
-
-# III. Other Lectures Topics and Activities Currently Under Development
-
-The following items are in progress but not currently planned for delivery in the month of January.
-
-## A. Legal Intensive Lecture Topics With Special Blockchain Focus
-
-1. Legal Identity: Spotlight on Legitimate Continuous Source, Autonomy and Consent of Identity
-2. Legal Notices: Spotlight on Providing and Receiving Valid, Verifiable & Binding Notice
-3: Regulated Records: Spotlight on Create/Modify, Secure/Access, Copy/Share & Store/Delete Laws
-4: Legal Entities: Spotlight on Entity Lifecycle of For-Profit/Non-Profit & Public/Quasi-Public
-5. Financial Regulation: Spotlight on Fiduciary Identity and Certification Services
-6. Elections Law: Spotlight on Protections and Safeguards for Secret Ballot Requirements
-7. Private Multilaterals: Spotlight on Supply Chain, Payment System & Identity Federation Rules
-
-
-## B. Group Discussion Topics on Potential of Blockchain to Resolve Legal Conundrums 
+Development of the following discussion activities are in progress in large and small group formats and it is planned that two or more will be ready for delivery in the month of January.
 
 1. Zoning: Predictable, Fairly Applied Rules for Zoning, Urban Planning and Land Use
 2. Drones: Rules for Autonomous Systems for Military, Intelligence and Law Enforcement 
