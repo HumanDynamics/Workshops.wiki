@@ -1,8 +1,8 @@
 This outline of the 2017 MIT/IAP Blockchain Legal Intensive course content is a work in progress.
 
-# I. Legal Intensive Lectures 
+# I. Blockchain Legal Intensive Lectures 
 
-## A. Defining and Distinguishing Business, Legal and Technology Dimensions of Blockchain Systems
+## A. Business, Legal and Technology Dimensions of Blockchain Systems
 
 **Topics Covered:**
 
@@ -12,25 +12,23 @@ This outline of the 2017 MIT/IAP Blockchain Legal Intensive course content is a 
 4. Using Blockchain Technology Systems to Better Address Common Legal Issues
 5. Potential of Blockchain Technology Systems to Transform Law and Legal Practice
 
-## B. Understanding Legal and Regulatory Dimensions of Blockchain Technology Systems
+## B. Property Law and Blockchain Systems
 
-### 1: Property and Ownership
+Spotlights: Property Title, Ownership Rights and Value Exchange 
 
-Spotlights: Title, Rights and Exchange of Intangible Digital Assets 
+**Intangible, Digital Property Legal Topics Covered: **
 
-**Digital Property Legal Topics Covered: **
-
-* Nature and Definition of Property; 
-* The Bundle of Rights Knows as Property Ownership 
-* The Laws of Lost Property
+* Nature and Definitions of Property: Bundles of Rights Known as Ownership: 
+* Forms of Types of Property: Realty, Personalty, Tangible, Intangible and Digital Property
+* Ownership Boundary Conditions: Law of Lost Property and Treasure Hunting
 * Establishing Ownership Rights to Types of Property With No Title
 * Theft, Damage, Conversion and Other Violations of Property Rights
 * World Economic Forum Approaches to Personal Data as a New Asset Class
-* Identification and Tracking of Dynamically Evolving Analytics and Big Data
+* Identification and Tracking of Dynamically Evolving Analytics and Big Data Forms of Digital Property
 * Tax, SEC Disclosure and Litigation Approaches to Digital Asset Valuation
 
 
-### 2: Enforceable Contracts: 
+### C. Legal Contracts and Blockchain Systems: 
 
 **General Contract Law Topics Covered:**
 
@@ -52,16 +50,12 @@ Spotlights: UETA/ESIGN Electronic Agents and Automated Transactions
 * Exemplary Electronic Contract Practices in Commerce, Apps, Payments and Government 
 * Astonishing Speed of Light Automated Contract Practices in High Frequency Trading
 
-**Enforceable Contracts and Blockchain Topics Covered:**
+**Enforceable Contracts and Blockchain System Topics Covered:**
 
-* Linking the parties and property rights in legal contracts and transactions conducted on a blockchain
+* Linking the parties and property rights in legal contracts with the transactions conducted on a blockchain technology system
 * Linking the parties, provisions and processes of legal contracts and smart contracts pertaining to the same transaction(s)
 * Identifying the existence and potential impact of contractual terms associated with blockchain software and online services, including wallets, nodes, explorers, exchanges and integrations with off-chain systems.
 * Basic mapping between the business, legal and technology dimension of the same parties, roles, relationships, actions, interactions and transactions for a set of common blockchain case scenarios and fact patterns.
-
-### 3: Blockchain CLE Open Workbook of Reusable Samples, Standard Clauses and Common Terms
-
-* **Pending support and interest, this module may be available for inclusion in the January 2017 Blockchain Legal Intensive**
 
 
 # II. Hands-On, Project Based Experiential Learning: 
@@ -104,7 +98,7 @@ How to approach this exercise:
 * With a written script or by demonstration, show the testimony and/or objections necessary to prevent a smart contract from being entered into evidence.
 
 
-# III. Other Lectures Topics and Activities Currently Under Development
+# III. Other Lectures Topics, Materials and Activities Currently Under Development
 
 ## A. Legal Intensive Lecture Topics With Special Blockchain Focus
 
@@ -118,7 +112,11 @@ Development of the following lecture topics are in progress but not currently pl
 6. Elections Law: Spotlight on Protections and Safeguards for Secret Ballot Requirements
 7. Private Multilaterals: Spotlight on Supply Chain, Payment System & Identity Federation Rules
 
-## B. Hands-On, Project Based Experiential Learning: 
+## B: Blockchain CLE Open Workbook of Reusable Samples, Standard Clauses and Common Terms
+
+* **Pending support and interest, this module may be available for inclusion in the January 2017 Blockchain Legal Intensive**
+
+## C. Hands-On, Project Based Experiential Learning: 
 
 The following individual or team-based projects and activities are in progress and it is planned that two or more will be ready for delivery in the month of January.
 
@@ -128,7 +126,7 @@ The following individual or team-based projects and activities are in progress a
 4. Applying Blockchain for People to Safely Request/Receive Their Own Personal Data
 5. Applying Blockchain for Warehouse Receipts and Transferable Records
 
-## C. Group Discussion Topics on Potential of Blockchain to Resolve Legal Conundrums 
+## D. Group Discussion Topics on Potential of Blockchain to Resolve Legal Conundrums 
 
 Development of the following discussion activities are in progress in large and small group formats and it is planned that two or more will be ready for delivery in the month of January.
 
