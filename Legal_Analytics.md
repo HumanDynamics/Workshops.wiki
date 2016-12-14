@@ -2,6 +2,16 @@
 
 **Below is a running content collection of possible inputs to the upcoming January IAP Legal Analytics Workshop**
 
+## Open Web Stack Tools and Resources
+
+**For API and Schema**
+
+* http://graphql.org/code
+
+* https://www.getpostman.com
+
+* http://schema.org
+
 ## Simulating Court Judgments in New Situations
 
 An innovative set of situational classifications by areas of legal practice using AI and extensive ML expert training .  According to the [BLUE J site](http://www.bluejlegal.com/blue-j): 
