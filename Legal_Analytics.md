@@ -1,6 +1,13 @@
-# Running Content Collection 
+# 2017 MIT/IAP Legal Analytics Online Course
+**Draft Content and Activity Outline**
 
-**Below is a running content collection of possible inputs to the upcoming January IAP Legal Analytics Workshop**
+The 2017 MIT/IAP Legal Analytics Intensive online course offers participants multiple opportunities for direct discussion with the MIT teaching team and our invited expert lecturers  by live video (Skype/Hangout/etc) conference call and other channels.  Course modules include a set of readings and other materials with customized, pre-produced video lectures on key topics.  The course is centered on experiential learning exercises and team-based project activities.  
+
+Participation in this online course is offered free of charge but we can only offer a limited number of seats. Registration is subject to permission of the instructors and open to the public, with priority for current MIT students if the course is oversubscribed.  To be contacted when the course registration site is available later this December, please signup for law.MIT.edu updates here: http://law.mit.edu/contact
+
+# Parking Lot
+
+** Unstructured list of potential resources and running content collection of possible inputs to the upcoming January IAP Legal Analytics Workshop**
 
 ## Open Web Stack Tools and Resources
 
@@ -11,6 +18,19 @@
 * https://www.getpostman.com
 
 * http://schema.org
+
+## Potential Data Science and Applied Analytics Design Charrette for Blockchain Legal Intensive
+
+Try building a statistical model that is good at accurately describing the rights and obligations of any two parties vis-a-vis each other by starting with the spreadsheets and diagrams resulting from the exercise to map and track business, legal and technology dimensions of the roles, relationships, transactions and contracts of parties as they interact in various combinations over time.
+
+A key challenge will be to collect enough relevant data from one or more blockchains and potentially from transaction focused systems integrated with the blockchain(s) to build and validate a working statistical model.  For the data to be relevant, it should describe the then current business, legal and technology mappings described above in a clear, verifiable and well structured (ie CSV, JSON, etc) way.  Based on some exploration and testing, the basic patterns, ranges and parameters of the data should be formulated as an initial design patterns and behaviors to prototype, iterate and validate a working model. 
+
+Potential value and goals: 
+
+* In general, developing real-time descriptive and predictive analytics on current activities and behaviors occurring in the transactional system.
+* Blending real-time monitoring of the transactional environment with real-time, model-based analytics for continuous, data-driven assessment of the then current business, legal and technology roles, relationships, rights, responsibilities, recourse and remedies available for any given party conducting any given transaction at any given point in time.
+* Yielding significantly better marketplace and operational transactional performance and value-exchange outcomes by use of continuous, data-driven working models for predictive analytics, tactical business intelligence, decision support, dynamic risk control and adaptive business opportunity optimization.
+
 
 ## Simulating Court Judgments in New Situations
 
@@ -30,16 +50,3 @@ An innovative set of situational classifications by areas of legal practice usin
 * Determine if a worker is an employee or an independent contractor.
 ### HOME OFFICE CLASSIFIER
 * Determine if expenses related to a work space in the home can be deducted for tax purposes.
-
-## Potential Data Science and Applied Analytics Design Charrette for Blockchain Legal Intensive
-
-Try building a statistical model that is good at accurately describing the rights and obligations of any two parties vis-a-vis each other by starting with the spreadsheets and diagrams resulting from the exercise to map and track business, legal and technology dimensions of the roles, relationships, transactions and contracts of parties as they interact in various combinations over time.
-
-A key challenge will be to collect enough relevant data from one or more blockchains and potentially from transaction focused systems integrated with the blockchain(s) to build and validate a working statistical model.  For the data to be relevant, it should describe the then current business, legal and technology mappings described above in a clear, verifiable and well structured (ie CSV, JSON, etc) way.  Based on some exploration and testing, the basic patterns, ranges and parameters of the data should be formulated as an initial design patterns and behaviors to prototype, iterate and validate a working model. 
-
-Potential value and goals: 
-
-* In general, developing real-time descriptive and predictive analytics on current activities and behaviors occurring in the transactional system.
-* Blending real-time monitoring of the transactional environment with real-time, model-based analytics for continuous, data-driven assessment of the then current business, legal and technology roles, relationships, rights, responsibilities, recourse and remedies available for any given party conducting any given transaction at any given point in time.
-* Yielding significantly better marketplace and operational transactional performance and value-exchange outcomes by use of continuous, data-driven working models for predictive analytics, tactical business intelligence, decision support, dynamic risk control and adaptive business opportunity optimization.
-
