@@ -1,9 +1,7 @@
 **Computational Law Colloquium and Course Development Wiki**
 * Draft Syllabus and Activity Outline
 
-# 2017 MIT IAP Legal Analytics Workshop 
-
-## Course Description
+# Legal Analytics Workshop Description
 
 This course provides a conceptual overview and hands-on experience for using analytics to solve legal use cases. Each course module features direct discussion with the MIT teaching team and our invited expert lecturers by live video (Skype/Hangout/etc) conference call and other channels.  Course modules include a set of readings and other materials with customized, pre-produced video lectures on key topics.  The course is centered on experiential learning through interactive hands-on skill building, problem solving and team-based projects.
 
@@ -14,7 +12,10 @@ Participation in this online course is offered free of charge but we can only of
 
 ## E-Discovery and Predictive Analytics
 
+## Identities and Authorization in Cyberspace  
+
 ## DataVR for Experiencing and Exploring Analytics
+
 
 # Legal Analytics Hackathon Challenges
 
