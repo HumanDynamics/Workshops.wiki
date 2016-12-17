@@ -9,19 +9,17 @@ Participation in this online course is offered free of charge but we can only of
 
 ## High Level Transformational Technology Themes:
 
-***  Refactoring of Legal Information, Instruments and Interaction Into Networked Data, Connected Applications and Computational Systems, by Transforming Modes, Models and Methods of Law and Legal Practice.**
+> **Refactoring of Legal Information, Instruments and Interaction Into Networked Data, Connected Applications and Computational Systems, by Transforming Modes, Models and Methods of Law and Legal Practice.**
 
-* **Recognizing and understanding nature of computational law**:  "Being Digital" with legal records, signatures, notarizations, contracts, transactions, payments, deeds, notarizations, notices, authorizations and adjudication in computational commerce. 
+**Recognizing and understanding nature of computational law**:  "Being Digital" with legal records, signatures, notarizations, contracts, transactions, payments, deeds, notarizations, notices, authorizations and adjudication in computational commerce. 
 
-* **Using Case Based Fact Patterns** of Contextual Scenarios, Situations and Circumstances to Apply or Derive Legal Relationships, Rules and Results. 
+**Using Case Based Fact Patterns** of Contextual Scenarios, Situations and Circumstances to Apply or Derive Legal Relationships, Rules and Results. 
 
-* **Refactoring Law from Atoms to Bit**:  Understanding the Transformation of Physical Legal Artifacts and Manual Activities (Paper, Ink, Stamped, Sealed, Posted, Mailed, Delivered, etc) into Electronic, Networked, Logged, Encrypted and Automated Systems.  Using the Case Based Fact Patterns, Trace and Track the Legal Actors & Actions, Legal Roles & Relationships, Legal Rights & Responsibilities, Legal Recourse & Remedies and Legal Reasons & Results From Physical and Manual State Through Transformation in the Following Three Dynamic Digital Systems: 
+**Refactoring Law from Atoms to Bit**:  Understanding the Transformation of Physical Legal Artifacts and Manual Activities (Paper, Ink, Stamped, Sealed, Posted, Mailed, Delivered, etc) into Electronic, Networked, Logged, Encrypted and Automated Systems.  Using the Case Based Fact Patterns, Trace and Track the Legal Actors & Actions, Legal Roles & Relationships, Legal Rights & Responsibilities, Legal Recourse & Remedies and Legal Reasons & Results From Physical and Manual State Through Transformation in the Following Three Dynamic Digital Systems: 
 
-1 Adaptive data-driven services and autonomous business systems;
-
-2 Machine Learning and other AI technologies for legal use cases; and
-
-3 Blockchain, distributed ledger and smart contract systems
+* Adaptive data-driven services and autonomous business systems;
+* Machine Learning and other AI technologies for legal use cases; and
+* Blockchain, distributed ledger and smart contract systems
 
 ## Timely Legal Technology Themes and Topics: 
 
