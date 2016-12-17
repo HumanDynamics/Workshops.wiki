@@ -1,42 +1,51 @@
-**Computational Law Elective Course Development Wiki**
-* 2017 MIT/IAP Legal Analytics Course 
+**Course Development Wiki**
+* Computational Law Colloquium 
 * Draft Syllabus and Activity Outline
 
-# Legal Analytics Online Course 
 
 ## Course Description
 
-The 2017 MIT/IAP Legal Analytics Intensive online course offers participants multiple opportunities for direct discussion with the MIT teaching team and our invited expert lecturers  by live video (Skype/Hangout/etc) conference call and other channels.  Course modules include a set of readings and other materials with customized, pre-produced video lectures on key topics.  The course is centered on experiential learning through interactive hands-on skill building, problem solving and team-based projects.
+This course explores use of apps, automation for analytics to solve legal use cases. Each course module features direct discussion with the MIT teaching team and our invited expert lecturers by live video (Skype/Hangout/etc) conference call and other channels.  Course modules include a set of readings and other materials with customized, pre-produced video lectures on key topics.  The course is centered on experiential learning through interactive hands-on skill building, problem solving and team-based projects.
 
 Participation in this online course is offered free of charge but we can only offer a limited number of seats. Registration is subject to permission of the instructors and open to the public, with priority for current MIT students if the course is oversubscribed.  To be contacted when the course registration site is available later this December, please signup for law.MIT.edu updates here: http://law.mit.edu/contact
 
-## Technology Focused Topics:
+# Legal Foundations
 
-> **Refactoring of Legal Information, Instruments and Interaction Into Networked Data, Connected Applications and Computational Systems, by Transforming Modes, Models and Methods of Law and Legal Practice.**
+The course participants are encouraged to gain familiarity with relevant concepts and trending themes by reviewing background materials and participating in group discussions on the following topics: 
 
-**Recognizing and understanding nature of computational law**:  "Being Digital" with legal records, signatures, notarizations, contracts, transactions, payments, deeds, notarizations, notices, authorizations and adjudication in computational commerce. 
+**Law for becoming and being digital:**
 
-**Using Case Based Fact Patterns** of Contextual Scenarios, Situations and Circumstances to Apply or Derive Legal Relationships, Rules and Results. 
+* Identity
+* Property 
+* Transactions
+* Notices
+* Agency
+* Entities
+* Evidence
 
-**Refactoring Law from Atoms to Bit**:  Understanding the Transformation of Physical Legal Artifacts and Manual Activities (Paper, Ink, Stamped, Sealed, Posted, Mailed, Delivered, etc) into Electronic, Networked, Logged, Encrypted and Automated Systems.  Using the Case Based Fact Patterns, Trace and Track the Legal Actors & Actions, Legal Roles & Relationships, Legal Rights & Responsibilities, Legal Recourse & Remedies and Legal Reasons & Results From Physical and Manual State Through Transformation in the Following Three Dynamic Digital Systems: 
+**Technology for legal professionals**
 
-* Adaptive data-driven services and autonomous business systems;
-* Machine Learning and other AI technologies for legal use cases; and
-* Blockchain, distributed ledger and smart contract systems
-
-The course also addresses key themes from the perspective of lawyers and other professions in legal or heavily regulated environments, including:
-
-* Understanding E-Discovery and Predictive Coding 
+This course also covers several topics of special relevance to attorneys and to business or technology professionals operating in legal or heavily regulated environments, including:
 
 * Issues and Options Arising From Analytics and Blockchain for Regulatory Compliance
-
 * Examples and Fact Patterns for Automation of Law Offices and Legal Practice,
-
 * Implications of Machine Learning and AI for Fiduciary Duties and Attorney Ethics Requirements, and
-
 * Technology Problems and Prospects for Maintaining and Improving Rule of Law and Access to Justice
 
-## Optional Legal Hackathon Projects
+# Learning Modules
+
+## E-Discovery and Predictive Analytics
+
+## Digital Assets Ownership and Exchange
+
+
+# Tools and Projects
+
+## DataVR for Experiencing, Exploring and Explaining Analytics
+
+## Self-Sourced Identity and Digital Signatures
+
+## Online Legal Hackathon Projects Collaborations
 
 We are fortunate to have two separate legal hackathon style open challenges happening during IAP.  Participants in this course are welcome and invited to join one of the MIT Legal Hackers teams that will be collaborating on multiple projects for each open challenge.  Although the challenge events are situated in San Diego and the Washington DC area, the same system used for online participation in this course can be used for team collaboration and for developing, submitting and even presenting the team project to the challenge judges. Collaborating on an MIT Legal Hackers team project can provide a unique opportunity to gain invaluable experience solving difficult real-world challenges by using the new skills, tools and methods of applied legal analytics. 
 
@@ -80,6 +89,21 @@ Potential value and goals:
 * In general, developing real-time descriptive and predictive analytics on current activities and behaviors occurring in the transactional system.
 * Blending real-time monitoring of the transactional environment with real-time, model-based analytics for continuous, data-driven assessment of the then current business, legal and technology roles, relationships, rights, responsibilities, recourse and remedies available for any given party conducting any given transaction at any given point in time.
 * Yielding significantly better marketplace and operational transactional performance and value-exchange outcomes by use of continuous, data-driven working models for predictive analytics, tactical business intelligence, decision support, dynamic risk control and adaptive business opportunity optimization.
+
+## High Level Functional Understanding of the Transition to Computational Law 
+
+> **Refactoring of Legal Information, Instruments and Interaction Into Networked Data, Connected Applications and Computational Systems, by Transforming Modes, Models and Methods of Law and Legal Practice.**
+
+**Recognizing and understanding nature of computational law**:  "Being Digital" with legal records, signatures, notarizations, contracts, transactions, payments, deeds, notarizations, notices, authorizations and adjudication in computational commerce. 
+
+**Using Case Based Fact Patterns** of Contextual Scenarios, Situations and Circumstances to Apply or Derive Legal Relationships, Rules and Results. 
+
+**Refactoring Law from Atoms to Bit**:  Understanding the Transformation of Physical Legal Artifacts and Manual Activities (Paper, Ink, Stamped, Sealed, Posted, Mailed, Delivered, etc) into Electronic, Networked, Logged, Encrypted and Automated Systems.  Using the Case Based Fact Patterns, Trace and Track the Legal Actors & Actions, Legal Roles & Relationships, Legal Rights & Responsibilities, Legal Recourse & Remedies and Legal Reasons & Results From Physical and Manual State Through Transformation in the Following Three Dynamic Digital Systems: 
+
+* Adaptive data-driven services and autonomous business systems;
+* Machine Learning and other AI technologies for legal use cases; and
+* Blockchain, distributed ledger and smart contract systems
+
 
 
 ## Simulating Court Judgments in New Situations
