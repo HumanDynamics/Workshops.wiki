@@ -1,9 +1,12 @@
-# 2017 MIT/IAP Legal Analytics Online Course
-**Draft Content and Activity Outline**
+**Computational Law Elective Course Development Wiki**
+* 2017 MIT/IAP Legal Analytics Course 
+* Draft Syllabus and Activity Outline
+
+# Legal Analytics Online Course 
 
 ## Course Description
 
-The 2017 MIT/IAP Legal Analytics Intensive online course offers participants multiple opportunities for direct discussion with the MIT teaching team and our invited expert lecturers  by live video (Skype/Hangout/etc) conference call and other channels.  Course modules include a set of readings and other materials with customized, pre-produced video lectures on key topics.  The course is centered on experiential learning exercises and team-based project activities.  
+The 2017 MIT/IAP Legal Analytics Intensive online course offers participants multiple opportunities for direct discussion with the MIT teaching team and our invited expert lecturers  by live video (Skype/Hangout/etc) conference call and other channels.  Course modules include a set of readings and other materials with customized, pre-produced video lectures on key topics.  The course is centered on experiential learning through interactive hands-on skill building, problem solving and team-based projects.
 
 Participation in this online course is offered free of charge but we can only offer a limited number of seats. Registration is subject to permission of the instructors and open to the public, with priority for current MIT students if the course is oversubscribed.  To be contacted when the course registration site is available later this December, please signup for law.MIT.edu updates here: http://law.mit.edu/contact
 
@@ -34,6 +37,24 @@ The course also addresses key themes from the perspective of lawyers and other p
 * Implications of Machine Learning and AI for Fiduciary Duties and Attorney Ethics Requirements, and
 
 * Technology Problems and Prospects for Maintaining and Improving Rule of Law and Access to Justice
+
+## Optional Legal Hackathon Projects
+
+
+
+
+We are fortunate to have two separate legal hackathon style open challenges happening during IAP.  Participants in this course are welcome and invited to join one of the MIT Legal Hackers teams that will be collaborating on multiple projects for each open challenge.  Although the challenge events are situated in San Diego and the Washington DC area, the same system used for online participation in this course can be used for team collaboration and for developing, submitting and even presenting the team project to the challenge judges. Collaborating on an MIT Legal Hackers team project can provide a unique opportunity to gain invaluable experience solving difficult real-world challenges by using the new skills, tools and methods of applied legal analytics. 
+
+The two open challenges are:
+
+**The American Bar Association's First Legal Analytics Prototype Jam:** 
+* Form or join a team with others in this course to collaborate on a project for the first American Bar Association Legal Analytics challenge! This hackathon style data science challenge focuses on using applied legal analytics with the aim of assisting small businesses seeking to understand make decision about contract terms and conditions of various "Software as a Service" providers.  Projects will presented and reviewed at a special prototype jam session in San Diego by the ABA Cyberspace Law Committee on January 26th.  The ABA has kindly arranged for a live video channel between the MIT Media Lab and the prototype jam venue at WeWork in San Diego, which will enable participants in this course to hear/see and virtually participate in the event, including project presentations and feedback from invited judges.  
+* For more information, see: https://apps.americanbar.org/dch/committee.cfm?com=CL320042 and https://www.eventbrite.com/e/the-legal-analytics-working-group-prototype-jam-san-diego-registration-30191633990
+* Please refrain from registering through the EventBrite page unless you plan to participate in person at WeWork in San Diego. All participants in this course who choose to join an MIT Prototype Jam project team will have opportunity to register separately.
+
+**The Financial Entity Identification and Information Integration (FEIII) open data challenge:
+* This open challenge focuses on understanding the relationships among financial entities and the roles that they play in financial contracts as represented in documents and databases. The dataset consists of 10-K and 10-Q filings with the SEC, and the task is to identify sentences in the filings that provide evidence for a specific relationship between the filing financial entity and another mentioned financial entity.  MIT Legal Hackers team intends to computationally determine likelihood that the role of (or relationship with) a company was accurately reported in SEC disclosure by publicly traded companies (in 10-K and 10-Q filings). Opportunities for participants in this course to actively work various parts of this challenge project in collaboration with the MIT Legal Hackers team will be coordinated with the class schedule.  This challenge project will be worked on by the MIT Legal Hackers team from the first of the year until submission deadlines in February and March. 
+* For more information: https://ir.nist.gov/feiii/index.html and https://ir.nist.gov/feiii/about.html
 
 
 ---------------------------------------
