@@ -1,51 +1,22 @@
-**Course Development Wiki**
-* Computational Law Colloquium 
+**Computational Law Colloquium and Course Development Wiki**
 * Draft Syllabus and Activity Outline
 
+# 2017 MIT IAP Legal Analytics Workshop 
 
 ## Course Description
 
-This course explores use of apps, automation for analytics to solve legal use cases. Each course module features direct discussion with the MIT teaching team and our invited expert lecturers by live video (Skype/Hangout/etc) conference call and other channels.  Course modules include a set of readings and other materials with customized, pre-produced video lectures on key topics.  The course is centered on experiential learning through interactive hands-on skill building, problem solving and team-based projects.
+This course provides a conceptual overview and hands-on experience for using analytics to solve legal use cases. Each course module features direct discussion with the MIT teaching team and our invited expert lecturers by live video (Skype/Hangout/etc) conference call and other channels.  Course modules include a set of readings and other materials with customized, pre-produced video lectures on key topics.  The course is centered on experiential learning through interactive hands-on skill building, problem solving and team-based projects.
 
 Participation in this online course is offered free of charge but we can only offer a limited number of seats. Registration is subject to permission of the instructors and open to the public, with priority for current MIT students if the course is oversubscribed.  To be contacted when the course registration site is available later this December, please signup for law.MIT.edu updates here: http://law.mit.edu/contact
 
-# Legal Foundations
-
-The course participants are encouraged to gain familiarity with relevant concepts and trending themes by reviewing background materials and participating in group discussions on the following topics: 
-
-**Law for becoming and being digital:**
-
-* Identity
-* Property 
-* Transactions
-* Notices
-* Agency
-* Entities
-* Evidence
-
-**Technology for legal professionals**
-
-This course also covers several topics of special relevance to attorneys and to business or technology professionals operating in legal or heavily regulated environments, including:
-
-* Issues and Options Arising From Analytics and Blockchain for Regulatory Compliance
-* Examples and Fact Patterns for Automation of Law Offices and Legal Practice,
-* Implications of Machine Learning and AI for Fiduciary Duties and Attorney Ethics Requirements, and
-* Technology Problems and Prospects for Maintaining and Improving Rule of Law and Access to Justice
 
 # Learning Modules
 
 ## E-Discovery and Predictive Analytics
 
-## Digital Assets Ownership and Exchange
+## DataVR for Experiencing and Exploring Analytics
 
-
-# Tools and Projects
-
-## DataVR for Experiencing, Exploring and Explaining Analytics
-
-## Self-Sourced Identity and Digital Signatures
-
-## Online Legal Hackathon Projects Collaborations
+## Legal Analytics Hackathon Challenges
 
 We are fortunate to have two separate legal hackathon style open challenges happening during IAP.  Participants in this course are welcome and invited to join one of the MIT Legal Hackers teams that will be collaborating on multiple projects for each open challenge.  Although the challenge events are situated in San Diego and the Washington DC area, the same system used for online participation in this course can be used for team collaboration and for developing, submitting and even presenting the team project to the challenge judges. Collaborating on an MIT Legal Hackers team project can provide a unique opportunity to gain invaluable experience solving difficult real-world challenges by using the new skills, tools and methods of applied legal analytics. 
 
@@ -68,6 +39,37 @@ The two open challenges are:
 
 ** Unstructured list of potential resources and running content collection of possible inputs to the upcoming January IAP Legal Analytics Workshop**
 
+
+## Legal Foundations
+
+The course participants are encouraged to gain familiarity with relevant concepts and trending themes by reviewing background materials and participating in group discussions on the following topics: 
+
+### Digital Assets Ownership and Exchange
+
+### Self-Sourced Identity and Digital Signatures
+
+### Law for Being Digital
+
+* Identity
+* Property 
+* Transactions
+* Notices
+* Agency
+* Entities
+* Evidence
+
+### Becoming Digital for Legal Professionals
+
+This course also covers several topics of special relevance to attorneys and to business or technology professionals operating in legal or heavily regulated environments, including:
+
+* Issues and Options Arising From Analytics and Blockchain for Regulatory Compliance
+* Examples and Fact Patterns for Automation of Law Offices and Legal Practice,
+* Implications of Machine Learning and AI for Fiduciary Duties and Attorney Ethics Requirements, and
+* Technology Problems and Prospects for Maintaining and Improving Rule of Law and Access to Justice
+
+
+---------
+
 ## Open Web Stack Tools and Resources
 
 **For API and Schema**
@@ -77,6 +79,7 @@ The two open challenges are:
 * https://www.getpostman.com
 
 * http://schema.org
+
 
 ## Potential Data Science and Applied Analytics Design Charrette for Blockchain Legal Intensive
 
