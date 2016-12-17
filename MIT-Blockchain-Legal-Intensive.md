@@ -1,4 +1,4 @@
-This outline of the 2017 MIT/IAP Blockchain Legal Intensive course content is a work in progress.
+**The outline below is being refactored for merging into the [Legal Analytics Workshop](https://github.com/HumanDynamics/Workshops/wiki/2017-MIT-IAP-Legal-Analytics-Workshop) and was originally designed for a potential 2017 MIT/IAP Blockchain Legal Intensive course content is a work in progress.**
 
 # I. Blockchain Legal Intensive Lectures 
 
