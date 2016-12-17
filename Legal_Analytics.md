@@ -1,9 +1,45 @@
 # 2017 MIT/IAP Legal Analytics Online Course
 **Draft Content and Activity Outline**
 
+## Course Description
+
 The 2017 MIT/IAP Legal Analytics Intensive online course offers participants multiple opportunities for direct discussion with the MIT teaching team and our invited expert lecturers  by live video (Skype/Hangout/etc) conference call and other channels.  Course modules include a set of readings and other materials with customized, pre-produced video lectures on key topics.  The course is centered on experiential learning exercises and team-based project activities.  
 
 Participation in this online course is offered free of charge but we can only offer a limited number of seats. Registration is subject to permission of the instructors and open to the public, with priority for current MIT students if the course is oversubscribed.  To be contacted when the course registration site is available later this December, please signup for law.MIT.edu updates here: http://law.mit.edu/contact
+
+## High Level Transformational Technology Themes:
+
+***  Refactoring of Legal Information, Instruments and Interaction Into Networked Data, Connected Applications and Computational Systems, by Transforming Modes, Models and Methods of Law and Legal Practice.**
+
+* Recognizing and understanding nature of computational law.  "Being Digital" with legal records, signatures, notarizations, contracts, transactions, payments, deeds, notarizations, notices, authorizations and adjudication in computational commerce. 
+
+* **Using Case Based Fact Patterns** of Contextual Scenarios, Situations and Circumstances to Apply or Derive Legal Relationships, Rules and Results. 
+
+* **Refactoring Law from Atoms to Bit**:  Understanding the Transformation of Physical Legal Artifacts and Manual Activities (Paper, Ink, Stamped, Sealed, Posted, Mailed, Delivered, etc) into Electronic, Networked, Logged, Encrypted and Automated Systems.  Using the Case Based Fact Patterns, Trace and Track the Legal Actors & Actions, Legal Roles & Relationships, Legal Rights & Responsibilities, Legal Recourse & Remedies and Legal Reasons & Results From Physical and Manual State Through Transformation in the Following Three Dynamic Digital Systems: 
+
+* Adaptive data-driven services and autonomous business systems;
+
+* Machine Learning and other AI technologies for legal use cases; and
+
+* Blockchain, distributed ledger and smart contract systems
+
+## Timely Legal Technology Themes and Topics: 
+
+The course also addresses key themes from the perspective of lawyers and other professions in legal or heavily regulated environments, including:
+
+* E-Discovery and Predictive Coding,
+
+* Issues and Options Arising From Analytics and Blockchain for Regulatory Compliance
+
+* Examples and Fact Patterns for Automation of Law Offices and Legal Practice,
+
+* Implications of Machine Learning and AI for Fiduciary Duties and Attorney Ethics Requirements, and
+
+* Technology Problems and Prospects for Maintaining and Improving Rule of Law and Access to Justice
+
+
+---------------------------------------
+
 
 # Parking Lot
 
