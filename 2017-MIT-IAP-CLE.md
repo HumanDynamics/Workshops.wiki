@@ -10,7 +10,7 @@ The 2017 MIT/IAP Legal Analytics Intensive online course offers participants mul
 
 Participation in this online course is offered free of charge but we can only offer a limited number of seats. Registration is subject to permission of the instructors and open to the public, with priority for current MIT students if the course is oversubscribed.  To be contacted when the course registration site is available later this December, please signup for law.MIT.edu updates here: http://law.mit.edu/contact
 
-## High Level Transformational Technology Themes:
+## Technology Focused Topics:
 
 > **Refactoring of Legal Information, Instruments and Interaction Into Networked Data, Connected Applications and Computational Systems, by Transforming Modes, Models and Methods of Law and Legal Practice.**
 
@@ -24,11 +24,9 @@ Participation in this online course is offered free of charge but we can only of
 * Machine Learning and other AI technologies for legal use cases; and
 * Blockchain, distributed ledger and smart contract systems
 
-## Timely Legal Technology Themes and Topics: 
-
 The course also addresses key themes from the perspective of lawyers and other professions in legal or heavily regulated environments, including:
 
-* E-Discovery and Predictive Coding,
+* Understanding E-Discovery and Predictive Coding 
 
 * Issues and Options Arising From Analytics and Blockchain for Regulatory Compliance
 
@@ -39,9 +37,6 @@ The course also addresses key themes from the perspective of lawyers and other p
 * Technology Problems and Prospects for Maintaining and Improving Rule of Law and Access to Justice
 
 ## Optional Legal Hackathon Projects
-
-
-
 
 We are fortunate to have two separate legal hackathon style open challenges happening during IAP.  Participants in this course are welcome and invited to join one of the MIT Legal Hackers teams that will be collaborating on multiple projects for each open challenge.  Although the challenge events are situated in San Diego and the Washington DC area, the same system used for online participation in this course can be used for team collaboration and for developing, submitting and even presenting the team project to the challenge judges. Collaborating on an MIT Legal Hackers team project can provide a unique opportunity to gain invaluable experience solving difficult real-world challenges by using the new skills, tools and methods of applied legal analytics. 
 
