@@ -41,6 +41,9 @@ The two open challenges are:
 
 **The following course outline content is being refactored as inputs for various learning modules and team projects of the Legal Analytics Workshop, and was originally designed to support a [Blockchain Legal Intensive](https://github.com/HumanDynamics/Workshops/wiki/MIT-Blockchain-Legal-Intensive) course**
 
+
+# I. Blockchain Legal Intensive Lectures 
+
 ## A. Business, Legal and Technology Dimensions of Blockchain Systems
 
 **Topics Covered:**
