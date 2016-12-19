@@ -1,6 +1,35 @@
 **Computational Law Colloquium and Course Development Wiki**
 * Draft Syllabus and Activity Outline
 
+This course provides a conceptual overview and hands-on projects for understanding and solving legal use cases with data driven analytics, blockchain and virtual reality technologies.  The course includes seminar style lecture/discussion sessions and hands-on, experiential learning through team projects. The course covers:
+
+* Data Analytics and Law, including 1) Exploring AI/Machine Learning for solving legal use cases; and 2) Using VR for data-driven visualization of complex legal relationships and contexts
+
+* Digital Assets, including: 1) Ownership rights and fair value exchanges of digital property; and 2) Electronic contracts, automated transactions and autonomous agents
+
+* Digital Identity, including: 1) Technology and architecture for individual autonomy and control of individual identity and personal data; and 2) Open-web tools, API frameworks and design patterns for private key management and managing multiple digital signatures, electronic notarization and attenstations on one contract.
+
+* Blockchain and Legal Contracts, including 1) Understanding how "smart contracts" on blockchains and existing automated contract transactions integrate; and 2) Using browser extensions for digital signatures on legal contracts and blockchain "smart contracts" 
+
+Registration is by permission of the instructors.  For more information or to apply, see: http://law.MIT.edu
+
+* This course is scheduled from 2-6pm at the MIT Media Lab on January 23, 24, 30 and 31.	
+* For the detailed syllabus, please see: law.MIT.edu/IAP-2017
+* Enrollment: By permission of instructors 
+* Sign-up by 01/13 
+* Limited to 40 participants 
+* Attendance: Participants welcome at individual sessions 
+* Prereq: N/A
+
+---------------------------------------
+
+
+# Parking Lot
+
+**The following course outline content is being refactored as inputs for various learning modules and team projects of the Legal Analytics Workshop, and was originally designed to support a [Blockchain Legal Intensive](https://github.com/HumanDynamics/Workshops/wiki/MIT-Blockchain-Legal-Intensive) course**
+
+
+
 # Computational Law Workshop Description
 
 This course provides a conceptual overview and hands-on experience for using analytics to solve legal use cases. Each course module features direct discussion with the MIT teaching team and our invited expert lecturers by live video (Skype/Hangout/etc) conference call and other channels.  Course modules include a set of readings and other materials with customized, pre-produced video lectures on key topics.  The course is centered on experiential learning through interactive hands-on skill building, problem solving and team-based projects.
@@ -34,13 +63,8 @@ The two open challenges are:
 * For more information: https://ir.nist.gov/feiii/index.html and https://ir.nist.gov/feiii/about.html
 
 
----------------------------------------
 
-
-# Parking Lot
-
-**The following course outline content is being refactored as inputs for various learning modules and team projects of the Legal Analytics Workshop, and was originally designed to support a [Blockchain Legal Intensive](https://github.com/HumanDynamics/Workshops/wiki/MIT-Blockchain-Legal-Intensive) course**
-
+---------------------
 
 # I. Blockchain Legal Intensive Lectures 
 
