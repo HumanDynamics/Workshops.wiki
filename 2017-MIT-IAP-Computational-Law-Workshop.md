@@ -1,6 +1,8 @@
 **Computational Law Colloquium and Course Development Wiki**
 * Draft Syllabus and Activity Outline
 
+# Computational Law Course Description
+
 This course provides a conceptual overview and hands-on projects for understanding and solving legal use cases with data driven analytics, blockchain and virtual reality technologies.  The course includes seminar style lecture/discussion sessions and hands-on, experiential learning through team projects. The course covers:
 
 * Data Analytics and Law, including 1) Exploring AI/Machine Learning for solving legal use cases; and 2) Using VR for data-driven visualization of complex legal relationships and contexts
@@ -11,10 +13,10 @@ This course provides a conceptual overview and hands-on projects for understandi
 
 * Blockchain and Legal Contracts, including 1) Understanding how "smart contracts" on blockchains and existing automated contract transactions integrate; and 2) Using browser extensions for digital signatures on legal contracts and blockchain "smart contracts" 
 
-Registration is by permission of the instructors.  For more information or to apply, see: http://law.MIT.edu
+Registration is by permission of the instructors.  For more information or to apply, see: https://law.mit.edu/2017-IAP
 
 * This course is scheduled from 2-6pm at the MIT Media Lab on January 23, 24, 30 and 31.	
-* For the detailed syllabus, please see: law.MIT.edu/IAP-2017
+* For the detailed syllabus, please see: https://law.MIT.edu/IAP-2017
 * Enrollment: By permission of instructors 
 * Sign-up by 01/13 
 * Limited to 40 participants 
