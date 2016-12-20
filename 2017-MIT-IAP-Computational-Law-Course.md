@@ -9,22 +9,20 @@ This course provides a conceptual overview and hands-on projects for understandi
 
 * Digital Assets, including: 1) Ownership rights and fair value exchanges of digital property; and 2) Electronic contracts, automated transactions and autonomous agents
 
-* Digital Identity, including: 1) Technology and architecture for individual autonomy and control of individual identity and personal data; and 2) Open-web tools, API frameworks and design patterns for private key management and managing multiple digital signatures, electronic notarization and attenstations on one contract.
+* Digital Identity, including: 1) Technology and architecture for individual autonomy and control of individual identity and personal data; and 2) Open-web tools, API frameworks and design patterns for private key management and managing multiple digital signatures, electronic notarizations and attestations on one contract.
 
 * Blockchain and Legal Contracts, including 1) Understanding how "smart contracts" on blockchains and existing automated contract transactions integrate; and 2) Using browser extensions for digital signatures on legal contracts and blockchain "smart contracts" 
 
-Registration is by permission of the instructors.  For more information or to apply, see: https://law.mit.edu/2017-IAP
+There are four scheduled session of this course on January 23, 24, 30 and 31 from 2-6pm Eastern and an optional "Legal Hackathon" style session with the Cyberlaw Committee of the American Bar Association the evening of January 26 (more sessions may be added).  An application for in-person or online participation may be requested at https://law.MIT.edu/Contact 
 
-* This course is scheduled from 2-6pm at the MIT Media Lab on January 23, 24, 30 and 31.	
-* For the detailed syllabus, please see: https://law.MIT.edu/IAP-2017
-* Enrollment: By permission of instructors 
-* Sign-up by 01/13 
-* Limited to 40 participants 
-* Attendance: Participants welcome at individual sessions 
+Standard MIT/IAP Course Information: 
+* Enrollment: By permission of instructors
+* Sign-up by 01/13
 * Prereq: N/A
+* Limited to 40 participants
+* Attendance: Participants welcome to register for individual sessions
 
 ---------------------------------------
-
 
 # Parking Lot
 
