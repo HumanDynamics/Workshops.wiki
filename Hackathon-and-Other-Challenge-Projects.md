@@ -8,10 +8,10 @@ Although the challenge events are situated in San Diego and the Washington DC ar
 
 The two open challenges are:
 
-## The ABA Prototype Jam on Legal Analytics
+## The ABA [Legal Analytics Prototype Jam](http://prototypejam.org)
 
 * Form or join a team with others in this course to collaborate on a project for the first American Bar Association Legal Analytics challenge! This hackathon style data science challenge focuses on using applied legal analytics with the aim of assisting small businesses seeking to understand make decision about contract terms and conditions of various "Software as a Service" providers.  Projects will presented and reviewed at a special prototype jam session in San Diego by the ABA Cyberspace Law Committee on January 26th.  The ABA has kindly arranged for a live video channel between the MIT Media Lab and the prototype jam venue at WeWork in San Diego, which will enable participants in this course to hear/see and virtually participate in the event, including project presentations and feedback from invited judges.  
-* For more information, see: https://apps.americanbar.org/dch/committee.cfm?com=CL320042 and https://www.eventbrite.com/e/the-legal-analytics-working-group-prototype-jam-san-diego-registration-30191633990
+* For more information, see: http://prototypejam.org and https://apps.americanbar.org/dch/committee.cfm?com=CL320042 and also https://www.eventbrite.com/e/the-legal-analytics-working-group-prototype-jam-san-diego-registration-30191633990
 * Please refrain from registering through the EventBrite page unless you plan to participate in person at WeWork in San Diego. All participants in this course who choose to join an MIT Prototype Jam project team will have opportunity to register separately.
 
 ## Financial Entity Open Challenge on Roles and Relationships
