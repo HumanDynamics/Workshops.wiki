@@ -18,5 +18,5 @@ The two open challenges are:
 * The Financial Entity Identification and Information Integration (FEIII) open challenge focuses on understanding the relationships among financial entities and the roles that they play in financial contracts as represented in documents and databases. The dataset consists of 10-K and 10-Q filings with the SEC, and the task is to identify sentences in the filings that provide evidence for a specific relationship between the filing financial entity and another mentioned financial entity.  MIT Legal Hackers team intends to computationally determine likelihood that the role of (or relationship with) a company was accurately reported in SEC disclosure by publicly traded companies (in 10-K and 10-Q filings). Opportunities for participants in this course to actively work various parts of this challenge project in collaboration with the MIT Legal Hackers team will be coordinated with the class schedule.  This challenge project will be worked on by the MIT Legal Hackers team from the first of the year until submission deadlines in February and March. 
 * For more information: https://ir.nist.gov/feiii/index.html and https://ir.nist.gov/feiii/about.html
 
-# More Legal Hackathon Events Will be Added Below
+**Additional Legal Hackathon Events Will be Added Below**
 
